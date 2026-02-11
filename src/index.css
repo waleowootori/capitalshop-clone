@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sacramento&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-family-sacramento: "Sacramento", cursive;
+  --font-weight-sacramento: 400;
+  --font-style-sacramento: normal;
+  --font-size-base: 1rem;
+  --color-primary: #1976d2;
+  --color-secondary: #424242;
+  --font-family: "Jost", sans-serif;
+  --font-optical-sizing: auto;
+  --font-weight: <weight>;
+  --font-style: normal;
+}
